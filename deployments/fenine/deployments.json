@@ -1,0 +1,30 @@
+{
+  "_comment": "Fenine ENS deployment summary",
+  "_network": "Fenine Network",
+  "_chainId": 920,
+  "_rpc": "https://rpc.fene.app",
+  "_tld": ".fen",
+  "_exported_at": "2026-04-18T17:58:00.000Z",
+  "ENSRegistry": "0x548c67cbd80e8018b9792caea0314569505f06b9",
+  "Root": "0x21bc7d444f5d5d3d4f9d825b398c59d39113897d",
+  "RootSecurityController": "0x1267a6fb98afc3263c74b4bc523da8492f073cd9",
+  "BaseRegistrarImplementation": "0x253c820093b8548725daa855c1e769f6bbc94655",
+  "RegistrarSecurityController": "0xd072bad7bb6bfb6fcdff065ae3a938d5dd48ac67",
+  "DummyOracle": "0x4f8d3512e6ef2f8d220480971fcfa364a9df321b",
+  "ExponentialPremiumPriceOracle": "0x2dcdf6d1e292f2b7adbf90a2f0e7a152f426b9a2",
+  "OwnedResolver": "0xe814551e1ce092e3994718ad98fa017fff5b25a7",
+  "PublicResolver": "0x6d9345532ac1ebd319bebebdf7487ba60233ac35",
+  "ReverseRegistrar": "0xa60058f92941c9d389b07227f74eebab63a1db1b",
+  "DefaultReverseRegistrar": "0xb41a6dae1018ea27563cddcc12561424b8c59cd6",
+  "DefaultReverseResolver": "0x8e1c98be930685ce53de34e91cdf2e46353e8a5b",
+  "StaticMetadataService": "0x986281003df37b44434253296656b400321f9e4a",
+  "FENRegistrarController": "0x055188c570f01a2d162c343844143ccff6a1062a",
+  "FENNameWrapper": "0x6f40c7ff975bb133bb82dc92660333d60f297ed8",
+  "BatchGatewayProvider": "0xd93886fdcbe71a3db8e0d1da5f51b58438a05308",
+  "UniversalResolver": "0x4653bd01cba871490036216d5ae6db05f2205466",
+  "_hash_values": {
+    "FEN_LABEL": "fen",
+    "FEN_LABELHASH": "0x598d3e4c9c2d1b1d9ccb0c8e30d1e688b99ec45fc2a101e4f84ad95dee539de1",
+    "FEN_NODE": "0xdaab518a987b6c9802a58a6e09cf76d84ce8d91b53d1720a72457a0caeb6e763"
+  }
+}
